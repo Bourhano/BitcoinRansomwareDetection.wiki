@@ -53,6 +53,8 @@ Here, we have a toy network of 10 users (addresses) and 7 full transactions. The
 
 Now, we can continue defining the extracted features:
 
+<center><img src="https://github.com/Bourhano/BitcoinRansomewareDetection/raw/master/media/graph_transactions.jpg"/></center>
+
 We denote weight of an address  the sum of fraction of coins that originate from a starter transaction and reach .
 
 We also define the loop of an address  which is the number of starter transactions which are connected to  with more than one directed paths, e.g. in our toy network, the address  has the loop equal to 1; this is because of the starter transaction tx4 that splits its coins, moves these coins in different paths, and then merge these coins in the same address .
