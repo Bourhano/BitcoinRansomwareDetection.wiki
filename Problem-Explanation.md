@@ -53,7 +53,7 @@ Here, we have a toy network of 10 users (addresses) and 7 full transactions. The
 
 Now, we can continue defining the extracted features:
 
-<center><img src="https://github.com/Bourhano/BitcoinRansomewareDetection/raw/master/media/graph_transactions.jpg"/></center>
+<center><img src="https://github.com/Bourhano/BitcoinRansomewareDetection/raw/master/media/graph_transactions.jpg" width="500"/></center>
 
 We denote weight of an address  the sum of fraction of coins that originate from a starter transaction and reach .
 
